@@ -1,3 +1,5 @@
+import DebugLab1 from "./DebugLab1"
+
 interface TeamMember {
   id: number,
   name: string,
@@ -82,6 +84,8 @@ function App() {
       <h2 className="text-xl font-bold">Empty State Check</h2>
       <TeamSummary members={emptyTeam} />
       <TeamList members={emptyTeam} />
+
+      <DebugLab1 />
     </main>
   )
 }
